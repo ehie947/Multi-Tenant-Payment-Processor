@@ -488,7 +488,6 @@
         (ok true)
     )
 )
-
 ;; Create escrow
 (define-public (create-escrow
     (tenant-id uint)
