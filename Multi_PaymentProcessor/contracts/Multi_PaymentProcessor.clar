@@ -341,7 +341,6 @@
         (ok invoice-id)
     )
 )
-
 ;; Pay an invoice
 (define-public (pay-invoice (invoice-id uint))
     (let
