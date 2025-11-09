@@ -128,7 +128,6 @@
         released-at: (optional uint)
     }
 )
-
 ;; Tenant balances
 (define-map tenant-balances uint uint)
 
