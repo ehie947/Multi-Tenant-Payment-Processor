@@ -80,7 +80,6 @@
         completed-at: (optional uint)
     }
 )
-
 ;; Invoices
 (define-map invoices
     uint ;; invoice-id
