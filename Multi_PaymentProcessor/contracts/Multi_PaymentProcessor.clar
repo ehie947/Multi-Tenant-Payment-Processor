@@ -461,7 +461,6 @@
         )
     )
 )
-
 ;; Cancel subscription
 (define-public (cancel-subscription (sub-id uint))
     (let
