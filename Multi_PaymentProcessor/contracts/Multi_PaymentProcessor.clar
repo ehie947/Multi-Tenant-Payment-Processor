@@ -234,7 +234,6 @@
         (ok new-tenant-id)
     )
 )
-
 ;; Process a payment
 (define-public (process-payment 
     (tenant-id uint) 
