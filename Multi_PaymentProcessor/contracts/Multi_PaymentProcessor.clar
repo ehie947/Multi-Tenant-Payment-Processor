@@ -378,7 +378,6 @@
         )
     )
 )
-
 ;; Create a subscription
 (define-public (create-subscription
     (tenant-id uint)
