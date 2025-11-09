@@ -417,7 +417,6 @@
         (ok sub-id)
     )
 )
-
 ;; Process subscription payment
 (define-public (process-subscription-payment (sub-id uint))
     (let
