@@ -61,7 +61,6 @@
         created-at: uint
     }
 )
-
 ;; Tenant lookup by owner
 (define-map tenant-by-owner principal uint)
 
