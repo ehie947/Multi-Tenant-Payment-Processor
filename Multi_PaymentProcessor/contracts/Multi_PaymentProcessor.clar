@@ -302,7 +302,6 @@
         (ok payment-id)
     )
 )
-
 ;; Create an invoice
 (define-public (create-invoice 
     (tenant-id uint)
