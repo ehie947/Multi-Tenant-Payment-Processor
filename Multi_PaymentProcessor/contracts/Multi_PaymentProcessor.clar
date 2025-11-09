@@ -96,7 +96,6 @@
         payment-id: (optional uint)
     }
 )
-
 ;; Subscriptions
 (define-map subscriptions
     uint ;; subscription-id
